@@ -21,22 +21,6 @@ Siswa sekolah menengah pertama (SMP) yang berfokus pada pengembangan website dan
 
 ---
 
-## Struktur Aset & CDN (jsDelivr)
-
-Aset statis pada repositori ini disajikan melalui CDN **jsDelivr**:
-
-- **Stylesheet & Script (`@master`, minified):**
-  - `https://cdn.jsdelivr.net/gh/IKRafa/Portofolio@master/style.css`
-  - `https://cdn.jsdelivr.net/gh/IKRafa/Portofolio@master/script.js`
-- **Foto & Ikon Aplikasi (`@main`):**
-  - `rafa.webp` — Foto profil
-  - `framix.webp` — Logo aplikasi Framix
-  - `awanku.webp` — Logo aplikasi Awanku
-- **Sertifikat Kaggle (`@main`):**
-  - Folder `Sertifikat Coding Kagle/` (17 sertifikat berformat `.webp`)
-
----
-
 ## Kontak
 
 - **Email:** [rafakadek14@gmail.com](mailto:rafakadek14@gmail.com)
